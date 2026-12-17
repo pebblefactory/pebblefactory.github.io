@@ -3,185 +3,310 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GrowDot 개인정보처리방침 / Privacy Policy - Pebble Factory</title>
+  <title>개인정보처리방침 · Privacy Policy | 페블가계부 (PebbleLedger)</title>
   <style>
     :root {
-      --bg: #fffbf0;
-      --card: #ffffff;
-      --ink: #2b2538;
-      --muted: #5e556b;
-      --accent: #f0785a;
-      --border: #e3d6be;
+      --primary: #0F766E;
+      --primary-soft: #CCFBF1;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+      color: var(--text);
       line-height: 1.7;
     }
-    .wrap {
-      max-width: 780px;
+    header {
+      background: linear-gradient(135deg, #0D6B63 0%, #0F766E 100%);
+      color: #FFFFFF;
+      padding: 36px 20px 32px;
+    }
+    .header-inner {
+      max-width: 820px;
       margin: 0 auto;
-      background: var(--card);
-      border: 1.5px solid var(--border);
-      border-radius: 16px;
-      padding: 28px 24px;
-    }
-    .lang-nav {
       display: flex;
-      gap: 8px;
-      margin-bottom: 20px;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
     }
-    .lang-nav a {
-      text-decoration: none;
-      font-size: 14px;
+    .brand {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 13px;
       font-weight: 700;
-      color: var(--ink);
-      background: #f3e7d3;
-      padding: 6px 14px;
+      padding: 5px 12px;
       border-radius: 999px;
+      margin-bottom: 10px;
     }
-    .lang-nav a:hover { background: #ffddd2; }
-    h1 { font-size: 24px; margin: 0 0 8px; }
-    h2 { font-size: 17px; margin: 24px 0 8px; color: var(--accent); }
-    p, li { font-size: 14.5px; color: var(--ink); }
-    .meta { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
-    ul { padding-left: 20px; margin: 6px 0 12px; }
-    hr { border: none; border-top: 1.5px dashed var(--border); margin: 36px 0; }
-    a { color: #d95738; }
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 7px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .lang-btn.active {
+      background: #FFFFFF;
+      color: var(--primary);
+    }
+    main {
+      max-width: 820px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .summary-box {
+      background: #F0FDFA;
+      border: 1px solid #99F6E4;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      font-size: 14.5px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    h2:first-of-type { margin-top: 8px; }
+    p, li {
+      font-size: 15px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+    code {
+      background: #F1F5F9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13.5px;
+    }
+    .meta {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      padding: 0 20px 40px;
+      font-size: 13px;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="lang-nav">
-      <a href="#ko">한국어 (Korean)</a>
-      <a href="#en">English</a>
+  <header>
+    <div class="header-inner">
+      <div>
+        <span class="brand">PebbleFactory · PebbleLedger</span>
+        <h1 id="page-title">페블가계부 개인정보처리방침</h1>
+        <p class="subtitle" id="page-sub">패키지명: com.pebblefactory.pebbleledger · 시행일: 2026-12-17</p>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button class="lang-btn active" id="btn-ko" onclick="setLang('ko')">한국어</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
     </div>
+  </header>
 
+  <main>
     <!-- ================= 한국어 ================= -->
-    <section id="ko">
-      <h1>그로우도트(GrowDot) 개인정보처리방침</h1>
-      <p class="meta">개발사: 페블팩토리(Pebble Factory) · 시행일: 2026년 12월 8일</p>
+    <article class="card" id="content-ko">
+      <div class="summary-box">
+        <strong>핵심 요약:</strong> 페블가계부(PebbleLedger)는 <strong>오프라인 우선(Offline-first)</strong> 가계부 앱입니다.
+        사용자가 입력한 수입·지출·카테고리·메모 데이터는 <strong>사용자 기기 내부에만 저장</strong>되며,
+        개발자(PebbleFactory)의 별도 서버로 전송하거나 수집하지 않습니다.
+        선택적으로 Google Drive 백업을 사용하는 경우에도 사용자 본인의 비공개 앱 전용 폴더(<code>drive.appdata</code>)에만 저장됩니다.
+      </div>
 
-      <p>
-        페블팩토리(이하 "개발사")는 모바일 애플리케이션 <strong>그로우도트(GrowDot)</strong>(이하 "앱") 이용자의
-        개인정보를 소중하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다.
-      </p>
-
-      <h2>1. 수집하는 정보 및 저장 방식</h2>
+      <h2>1. 처리하는 개인정보 및 기기 저장 데이터</h2>
       <ul>
-        <li><strong>이용자 기기 내부 저장(서버 미전송):</strong> 이용자가 앱에 직접 입력한 미션(제목, 메모, 일정, 완료 기록), 펫 육성 상태, 도감, 상점 인벤토리, 앱 설정 등은 이용자 기기 내부에만 저장되며 개발사 서버로 전송되지 않습니다. 암호화 백업 파일(.gdbackup) 역시 이용자가 직접 기기 저장소에 보관합니다.</li>
-        <li><strong>제3자 SDK를 통한 자동 수집 정보:</strong> 앱은 무료 서비스 제공(광고) 및 오류 개선을 위해 아래의 외부 SDK를 사용하며, 해당 서비스 제공자가 기술적 정보를 자동으로 수집할 수 있습니다.
-          <ul>
-            <li><strong>Google AdMob:</strong> 기기 광고 ID(AAID), IP 주소, 대략적인 위치 정보, 광고 노출·클릭 등 상호작용 및 진단 정보</li>
-            <li><strong>Google Firebase Analytics:</strong> 화면 조회수 및 활성 체류 시간, 기기 모델·OS 버전·언어 등 익명 통계 정보 (이용자가 입력한 미션 제목·메모 등은 수집하지 않습니다.)</li>
-            <li><strong>Google Firebase Crashlytics:</strong> 앱 비정상 종료(크래시) 발생 시 오류 로그(스택 트레이스), 기기 상태, 직전 화면명</li>
-          </ul>
-        </li>
+        <li><strong>로컬 가계부 데이터 (서버 미전송):</strong> 사용자가 직접 입력한 거래 날짜, 금액, 대분류·소분류 카테고리, 메모, 앱 설정(테마·언어 등)은 기기 내 SQLite 데이터베이스에만 저장됩니다.</li>
+        <li><strong>금융 계좌·문자 미접근:</strong> 본 앱은 은행 계좌, 신용카드 정보, 금융 공동인증서, 문자메시지(SMS), 연락처, 위치 정보, 카메라, 기기 저장소 전체에 접근하지 않습니다.</li>
+        <li><strong>CSV 내보내기:</strong> 사용자가 직접 CSV 내보내기를 실행한 경우에만 기기 내에서 파일을 생성해 사용자가 선택한 공유 앱으로 전달하며, 외부 서버로 전송하지 않습니다.</li>
       </ul>
 
-      <h2>2. 정보의 이용 목적</h2>
+      <h2>2. Google Drive 비공개 백업 및 복구 (선택 기능)</h2>
+      <p>사용자가 설정 화면에서 직접 <strong>Google 계정 연결</strong>을 선택한 경우에 한해 아래와 같이 Google API를 사용합니다.</p>
       <ul>
-        <li>맞춤형 또는 비맞춤형 광고 제공 및 보상형 광고 보상 처리</li>
-        <li>앱 화면별 이용 현황 파악을 통한 사용성 개선</li>
-        <li>앱 오류·비정상 종료 원인 분석 및 안정성 향상</li>
+        <li><strong>사용 권한(OAuth 스코프):</strong> <code>https://www.googleapis.com/auth/drive.appdata</code> (앱 전용 숨김 폴더 단독 사용)</li>
+        <li><strong>접근 범위 제한:</strong> 사용자의 일반 Google Drive에 저장된 사진, 문서 등 다른 파일이나 폴더에는 일절 접근하거나 조회하지 않으며, 오직 페블가계부가 생성한 백업 파일만 읽고 쓸 수 있습니다.</li>
+        <li><strong>표시 정보:</strong> 연결 상태 안내를 위해 앱 화면에 로그인된 Google 계정 이메일 주소만 표시하며, 이를 개발자 서버에 저장하거나 제3자에게 제공하지 않습니다.</li>
+        <li><strong>Google API 사용자 데이터 정책 준수:</strong> 페블가계부의 Google API 데이터 사용 및 전송은 제한적 사용(Limited Use) 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API 서비스 사용자 데이터 정책</a>을 준수합니다.</li>
       </ul>
 
-      <h2>3. 제3자 서비스의 개인정보처리방침</h2>
-      <p>앱에 연동된 제3자 서비스의 개인정보 처리 기준은 각 제공사의 정책을 따릅니다.</p>
+      <h2>3. 제3자 SDK 및 광고 서비스</h2>
+      <p>페블가계부는 무료 앱 운영, 버전 안내 및 안정성 유지를 위해 아래 Google 공식 SDK를 사용합니다. 각 서비스의 데이터 처리는 해당 제공자의 개인정보처리방침을 따릅니다.</p>
       <ul>
-        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침 (AdMob · Firebase)</a></li>
-        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob 및 광고 파트너 안내</a></li>
+        <li><strong>Google AdMob (Google Mobile Ads SDK &amp; UMP):</strong> 배너, 전면, 보상형 광고 제공을 위해 광고 ID(AAID), 기기 정보, 대략적 위치, 광고 상호작용 및 진단 데이터가 처리될 수 있습니다. 적용 지역(EEA/영국 등) 사용자는 앱 내 <em>설정 &gt; 개인정보 보호 설정</em>에서 언제든 광고 동의 여부를 변경할 수 있습니다. (<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 광고 정책</a>)</li>
+        <li><strong>Firebase Remote Config:</strong> 최신 앱 버전 안내 및 안정적 구성 값 전달을 위해 Firebase 설치 ID(Firebase Installations ID) 및 앱 버전 정보가 처리될 수 있습니다. (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase 개인정보 보호 및 보안</a>)</li>
+        <li><strong>Google Play In-App Updates:</strong> Google Play 스토어를 통한 앱 업데이트 확인을 위해 사용됩니다. (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>)</li>
       </ul>
 
-      <h2>4. 앱 접근 권한 안내</h2>
+      <h2>4. 데이터 보관 기간 및 삭제 방법</h2>
       <ul>
-        <li><strong>알림(선택):</strong> 미션 리마인더, 탐험·휴양 복귀, 펫 케어 알림 발송에 사용됩니다.</li>
-        <li><strong>정확한 알람 예약(선택):</strong> 사용자가 지정한 시각에 맞춰 미션 및 활동 완료 알림을 발송하는 데 사용됩니다.</li>
-        <li><strong>네트워크 접근:</strong> 광고 로드 및 오류·통계 리포트 전송에 사용됩니다.</li>
+        <li><strong>기기 내 데이터 삭제:</strong> 앱을 삭제하거나 Android 기기 설정(<em>앱 &gt; 페블가계부 &gt; 저장공간 &gt; 데이터 삭제</em>)을 통해 즉시 영구 삭제됩니다.</li>
+        <li><strong>Google Drive 백업 데이터 삭제 및 권한 철회:</strong> 앱 내 <em>설정 &gt; 연결 해제</em>로 연결을 끊을 수 있으며, 백업된 숨김 파일은 <a href="https://drive.google.com/" target="_blank" rel="noopener">Google Drive</a>(<em>설정 &gt; 앱 관리 &gt; 페블가계부 &gt; 옵션 &gt; 숨겨진 앱 데이터 삭제</em>) 또는 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google 계정 연결된 앱 관리</a>에서 언제든 즉시 삭제·철회할 수 있습니다.</li>
+        <li><strong>개발자 보유 데이터:</strong> 개발자는 별도의 회원 서버나 사용자 데이터베이스를 운영하지 않으므로 별도 서버 삭제 절차가 필요하지 않습니다.</li>
       </ul>
 
-      <h2>5. 이용자의 권리 및 데이터 삭제 방법</h2>
+      <h2>5. 아동의 개인정보 보호</h2>
+      <p>본 앱은 만 14세 미만(해외 기준 만 13세 미만) 아동을 주 대상으로 설계되지 않았으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+      <h2>6. 개인정보처리방침의 변경 및 문의처</h2>
+      <p>본 방침은 법령 또는 서비스 변경에 따라 수정될 수 있으며, 변경 시 본 페이지를 통해 공지합니다. 개인정보와 관련된 문의는 아래 개발자 이메일로 연락해 주세요.</p>
       <ul>
-        <li>기기 내부에 저장된 모든 미션·펫 데이터는 <strong>앱을 삭제</strong>하면 즉시 영구 삭제됩니다.</li>
-        <li>맞춤형 광고 및 광고 ID 수집은 안드로이드 기기의 <strong>[설정 → 개인정보 보호(또는 Google) → 광고]</strong> 메뉴에서 언제든지 재설정하거나 삭제할 수 있습니다.</li>
-        <li>유럽경제지역(EEA)·영국 등 관련 법령이 적용되는 지역에서는 앱 내 <strong>[설정 → 광고 개인정보 설정]</strong>에서 동의 여부를 언제든 변경할 수 있습니다.</li>
+        <li><strong>개발자(운영자):</strong> PebbleFactory (페블팩토리)</li>
+        <li><strong>문의 이메일:</strong> <a class="contact-email-link" href="mailto:YOUR_EMAIL@gmail.com">YOUR_EMAIL@gmail.com</a></li>
       </ul>
 
-      <h2>6. 아동의 개인정보 보호</h2>
-      <p>
-        본 앱은 만 14세 미만(해외 만 13세 미만) 아동을 대상으로 하지 않으며, 고의로 아동의 개인정보를 수집하지 않습니다.
-        아동의 개인정보가 수집된 사실을 인지한 경우 아래 문의처로 연락해 주시면 즉시 조치하겠습니다.
-      </p>
-
-      <h2>7. 개인정보처리방침 변경 및 문의처</h2>
-      <p>본 방침이 변경될 경우 본 페이지를 통해 공지합니다. 문의 사항은 아래 이메일로 연락해 주세요.</p>
-      <ul>
-        <li><strong>개발사:</strong> 페블팩토리 (Pebble Factory)</li>
-        <li><strong>이메일:</strong> <a href="mailto:pebblefactory.help@gmail.com">pebblefactory.help@gmail.com</a></li>
-      </ul>
-    </section>
-
-    <hr />
+      <div class="meta">
+        <span>시행일: 2026년 12월 17일</span>
+        <a href="./index.html">페블가계부 소개 페이지로 돌아가기</a>
+      </div>
+    </article>
 
     <!-- ================= English ================= -->
-    <section id="en">
-      <h1>GrowDot Privacy Policy</h1>
-      <p class="meta">Developer: Pebble Factory · Effective Date: December 8, 2026</p>
+    <article class="card hidden" id="content-en">
+      <div class="summary-box">
+        <strong>Summary:</strong> PebbleLedger is an <strong>offline-first</strong> personal expense tracker.
+        All financial entries (dates, amounts, categories, and memos) are stored <strong>strictly on your device</strong>.
+        PebbleFactory does not operate a backend server to collect or store your personal ledger records.
+        Optional Google Drive backup uses only your private app-specific folder (<code>drive.appdata</code>).
+      </div>
 
-      <p>
-        Pebble Factory ("we", "our") respects your privacy. This Privacy Policy explains how
-        <strong>GrowDot</strong> ("the App") handles information when you use our Android application.
-      </p>
-
-      <h2>1. Information We Handle</h2>
+      <h2>1. Data Stored Locally on Your Device</h2>
       <ul>
-        <li><strong>Local-Only User Data:</strong> Your missions (titles, memos, schedules, completion logs), pet status, pokedex, inventory, and preferences are stored strictly on your device. We do not operate a backend server to collect or store this data. Encrypted backup files (.gdbackup) are exported and managed solely by you.</li>
-        <li><strong>Automatically Collected Data via Third-Party SDKs:</strong> To support free service through ads and improve app stability, the App integrates the following Google services:
-          <ul>
-            <li><strong>Google AdMob:</strong> Advertising ID (AAID), IP address, approximate location, ad impressions, clicks, and diagnostic data.</li>
-            <li><strong>Google Firebase Analytics:</strong> Anonymous screen view counts, active engagement duration, device model, OS version, and language. (We do not collect user-entered text such as mission titles or memos.)</li>
-            <li><strong>Google Firebase Crashlytics:</strong> Crash stack traces, device state, and the last visited screen name when an unexpected crash occurs.</li>
-          </ul>
-        </li>
+        <li><strong>Offline Ledger Data:</strong> Transaction dates, amounts, categories, subcategories, memos, and app preferences are stored locally in an on-device SQLite database and are never uploaded to developer servers.</li>
+        <li><strong>No Bank or Sensitive Device Access:</strong> PebbleLedger does not access bank accounts, credit card numbers, SMS messages, contacts, precise location, camera, or general device storage.</li>
+        <li><strong>CSV Export:</strong> When you initiate a CSV export, the file is generated locally on your device and shared only through the system share sheet you choose.</li>
       </ul>
 
-      <h2>2. How Information Is Used</h2>
+      <h2>2. Optional Google Drive Private Backup &amp; Restore</h2>
+      <p>Only when you explicitly choose <strong>Connect Google Account</strong> in Settings does the app request Google Sign-In and Google Drive API access:</p>
       <ul>
-        <li>To display banner and optional rewarded advertisements.</li>
-        <li>To understand screen-level usage and improve app experience.</li>
-        <li>To diagnose crashes and maintain app stability.</li>
+        <li><strong>OAuth Scope:</strong> <code>https://www.googleapis.com/auth/drive.appdata</code> only.</li>
+        <li><strong>Strict Scope Isolation:</strong> The app cannot view, access, or modify any of your regular Google Drive files or folders. It can only read and write its own hidden backup database file.</li>
+        <li><strong>Account Display:</strong> Your signed-in Google email address is displayed solely inside the app UI to indicate connection status and is never sent to or stored on developer servers.</li>
+        <li><strong>Google API Limited Use Compliance:</strong> PebbleLedger's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
       </ul>
 
-      <h2>3. Third-Party Privacy Policies</h2>
+      <h2>3. Third-Party SDKs &amp; Advertising</h2>
+      <p>To keep the app free and reliable, PebbleLedger integrates the following official Google SDKs:</p>
       <ul>
-        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy (AdMob &amp; Firebase)</a></li>
-        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">How Google uses information from apps</a></li>
+        <li><strong>Google AdMob (Google Mobile Ads SDK &amp; UMP):</strong> Used to serve banner, interstitial, and rewarded ads. Google may process Advertising ID (AAID), device information, approximate location, and ad interaction/diagnostic data under <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's Advertising Policies</a>. Users in applicable regions (such as EEA/UK) can review or withdraw consent anytime in <em>Settings &gt; Privacy Settings</em>.</li>
+        <li><strong>Firebase Remote Config:</strong> Used to check app update configurations and may process Firebase Installations ID and app version metadata under <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a>.</li>
+        <li><strong>Google Play In-App Updates:</strong> Used to check available app updates via Google Play (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>).</li>
       </ul>
 
-      <h2>4. Your Choices &amp; Data Deletion</h2>
+      <h2>4. Data Retention &amp; Deletion</h2>
       <ul>
-        <li>All local mission and pet data can be permanently deleted at any time by uninstalling the App.</li>
-        <li>You can reset or delete your Advertising ID in Android Settings under <strong>Settings → Google → Ads</strong> (or Privacy → Ads).</li>
-        <li>Where required by regional privacy laws (such as EEA/UK), you may update your ad consent preferences anytime via <strong>Settings → Privacy Options</strong> inside the App.</li>
+        <li><strong>Local Data:</strong> Uninstalling the app or clearing app storage in Android settings permanently deletes all local records.</li>
+        <li><strong>Google Drive Backup Data:</strong> You can disconnect your account in <em>Settings</em>, delete hidden backup files in <a href="https://drive.google.com/" target="_blank" rel="noopener">Google Drive</a> (<em>Settings &gt; Manage apps &gt; PebbleLedger &gt; Delete hidden app data</em>), or revoke access anytime at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a>.</li>
+        <li><strong>Developer Servers:</strong> PebbleFactory does not maintain user accounts or cloud databases containing your ledger data.</li>
       </ul>
 
       <h2>5. Children's Privacy</h2>
-      <p>
-        GrowDot is not directed to children under the age of 13 (or the equivalent minimum age in your jurisdiction),
-        and we do not knowingly collect personal information from children.
-      </p>
+      <p>PebbleLedger is not directed to children under the age of 13 (or 14 in South Korea), and we do not knowingly collect personal information from children.</p>
 
-      <h2>6. Contact Us</h2>
-      <p>If you have any questions about this Privacy Policy, please contact us:</p>
+      <h2>6. Changes &amp; Contact</h2>
+      <p>We may update this Privacy Policy from time to time and will post any updates on this page. If you have questions, please contact:</p>
       <ul>
-        <li><strong>Developer:</strong> Pebble Factory</li>
-        <li><strong>Email:</strong> <a href="mailto:pebblefactory.help@gmail.com">pebblefactory.help@gmail.com</a></li>
+        <li><strong>Developer:</strong> PebbleFactory</li>
+        <li><strong>Email:</strong> <a class="contact-email-link" href="mailto:YOUR_EMAIL@gmail.com">YOUR_EMAIL@gmail.com</a></li>
       </ul>
-    </section>
-  </div>
+
+      <div class="meta">
+        <span>Effective Date: December 17, 2026</span>
+        <a href="./index.html">Back to PebbleLedger Home</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 PebbleFactory. All rights reserved.
+  </footer>
+
+  <script>
+    // TODO: 아래 이메일 주소 1곳만 본인 개발자 이메일로 교체하세요!
+    const CONTACT_EMAIL = "YOUR_EMAIL@gmail.com";
+    document.querySelectorAll(".contact-email-link").forEach((el) => {
+      el.href = "mailto:" + CONTACT_EMAIL;
+      el.textContent = CONTACT_EMAIL;
+    });
+
+    function setLang(lang) {
+      const isKo = lang === "ko";
+      document.documentElement.lang = lang;
+      document.getElementById("content-ko").classList.toggle("hidden", !isKo);
+      document.getElementById("content-en").classList.toggle("hidden", isKo);
+      document.getElementById("btn-ko").classList.toggle("active", isKo);
+      document.getElementById("btn-en").classList.toggle("active", !isKo);
+      document.getElementById("page-title").textContent = isKo
+        ? "페블가계부 개인정보처리방침"
+        : "PebbleLedger Privacy Policy";
+      document.getElementById("page-sub").textContent = isKo
+        ? "패키지명: com.pebblefactory.pebbleledger · 시행일: 2026-12-17"
+        : "Package: com.pebblefactory.pebbleledger · Effective: Dec 17, 2026";
+    }
+
+    // URL 파라미터 ?lang=en 지원 (GCP OAuth / 영문 Play 스토어 링크용)
+    if (new URLSearchParams(window.location.search).get("lang") === "en") {
+      setLang("en");
+    }
+  </script>
 </body>
 </html>
