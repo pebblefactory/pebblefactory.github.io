@@ -3,100 +3,181 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pebble Factory · GrowDot</title>
+  <title>페블가계부 (PebbleLedger) | 3초 수기 가계부 · PebbleFactory</title>
   <style>
     :root {
-      --bg: #fffbf0;
-      --card: #ffffff;
-      --ink: #2b2538;
-      --muted: #5e556b;
-      --accent: #f0785a;
-      --mint: #52b788;
-      --border: #e3d6be;
+      --primary: #0F766E;
+      --primary-soft: #CCFBF1;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(160deg, #F8FAFC 0%, #F0FDFA 100%);
+      color: var(--text);
       min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px 16px;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
     }
-    .card {
-      width: 100%;
-      max-width: 560px;
-      background: var(--card);
-      border: 2px solid var(--ink);
-      border-radius: 16px;
-      padding: 32px 24px;
-      box-shadow: 0 5px 0 rgba(43, 37, 56, 0.22);
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 56px 20px 72px;
+    }
+    .hero {
       text-align: center;
+      margin-bottom: 44px;
     }
-    .badge {
+    .pill {
       display: inline-block;
-      background: #ffddd2;
-      color: var(--ink);
-      font-size: 12px;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-size: 13px;
       font-weight: 700;
-      padding: 4px 12px;
+      padding: 6px 16px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 16px;
     }
-    h1 { margin: 0 0 8px; font-size: 26px; }
-    p { margin: 0 0 18px; font-size: 15px; color: var(--muted); line-height: 1.6; }
-    .links {
+    h1 {
+      margin: 0 0 12px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.25;
+    }
+    .lead {
+      margin: 0 auto 24px;
+      max-width: 580px;
+      font-size: 16.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
       justify-content: center;
-      margin-top: 20px;
+      gap: 12px;
     }
     .btn {
-      text-decoration: none;
-      font-size: 14px;
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 15px;
       font-weight: 700;
-      padding: 10px 18px;
-      border-radius: 10px;
-      border: 1.8px solid var(--ink);
-      color: var(--ink);
-      background: #f3e7d3;
+      text-decoration: none;
+      transition: transform 0.12s ease;
     }
-    .btn.primary {
-      background: var(--accent);
-      color: #ffffff;
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--primary);
+      color: #FFFFFF;
     }
-    .footer {
-      margin-top: 24px;
-      font-size: 12.5px;
+    .btn-outline {
+      background: var(--surface);
+      color: var(--primary);
+      border: 1.5px solid #99F6E4;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .support {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      text-align: center;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    .support a {
+      color: var(--primary);
+      font-weight: 700;
+    }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 13px;
       color: var(--muted);
     }
   </style>
 </head>
 <body>
-  <main class="card">
-    <span class="badge">PEBBLE FACTORY</span>
-    <h1>그로우도트 (GrowDot)</h1>
-    <p>
-      오늘의 작은 점 하나가 나의 습관과 도트 펫을 자라게 합니다.<br />
-      할 일 · 습관 · 루틴을 기록하며 나만의 도트 펫과 마이룸을 키워보세요.
-    </p>
-    <p style="font-size: 13.5px;">
-      Small daily habits grow your retro pixel pet and cozy room.<br />
-      Available on Android (Google Play).
-    </p>
+  <div class="wrap">
+    <section class="hero">
+      <span class="pill">PebbleFactory · 페블가계부</span>
+      <h1>복잡한 연동 없이,<br />3초 수기 가계부</h1>
+      <p class="lead">
+        전용 계산기 키패드로 빠르게 기록하고, 대분류·소분류 2단계 통계와
+        내 Google Drive 비공개 백업으로 안심하고 관리하는 오프라인 우선 가계부입니다.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./privacy.html">개인정보처리방침 (Privacy Policy)</a>
+        <a class="btn btn-outline" href="../index.html">PebbleFactory 홈</a>
+      </div>
+    </section>
 
-    <div class="links">
-      <a class="btn primary" href="./privacy.html">개인정보처리방침 / Privacy Policy</a>
-      <a class="btn" href="mailto:pebblefactory.help@gmail.com">문의하기 / Contact</a>
-    </div>
+    <section class="grid">
+      <div class="card">
+        <h2>한눈에 보는 월간 캘린더</h2>
+        <p>날짜별 수입·지출 합계와 월간 잔액을 깔끔한 캘린더에서 즉시 확인합니다.</p>
+      </div>
+      <div class="card">
+        <h2>3초 만에 끝내는 수기 입력</h2>
+        <p>+ / - 계산을 지원하는 전용 숫자 키패드와 대·소분류 원탭 선택으로 빠르게 기록합니다.</p>
+      </div>
+      <div class="card">
+        <h2>2단계 정밀 소비 분석</h2>
+        <p>주별·월별·연별·사용자 지정 기간별 도넛 비중, 기간 추이, 수입 대비 지출률을 제공합니다.</p>
+      </div>
+      <div class="card">
+        <h2>비공개 Google Drive 백업</h2>
+        <p>외부 서버 전송 없이 기기에 안전하게 저장하고, 필요 시 본인 드라이브 앱 전용 폴더에 백업합니다.</p>
+      </div>
+    </section>
 
-    <div class="footer">
-      © 2026 Pebble Factory. All rights reserved.
-    </div>
-  </main>
+    <section class="support">
+      <strong>문의 및 지원 (Support)</strong><br />
+      앱 사용 중 문의 사항이나 오류 제보는
+      <a id="support-mail" href="mailto:YOUR_EMAIL@gmail.com">YOUR_EMAIL@gmail.com</a>
+      으로 연락해 주세요.
+    </section>
+
+    <footer>
+      &copy; 2026 PebbleFactory · Package: <code>com.pebblefactory.pebbleledger</code>
+    </footer>
+  </div>
+
+  <script>
+    // TODO: 아래 이메일 주소 1곳만 본인 개발자 이메일로 교체하세요!
+    const CONTACT_EMAIL = "YOUR_EMAIL@gmail.com";
+    const el = document.getElementById("support-mail");
+    el.href = "mailto:" + CONTACT_EMAIL;
+    el.textContent = CONTACT_EMAIL;
+  </script>
 </body>
 </html>
